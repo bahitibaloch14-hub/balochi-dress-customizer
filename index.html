@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balochi Dress Customizer</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+  body { background: linear-gradient(135deg, #8B0000, #DAA520); color: #fff; padding: 20px; min-height: 100vh;}
+  .container { max-width: 600px; margin: auto; background: #fff; color: #333; border-radius: 20px; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+  h1 { text-align: center; color: #8B0000; margin-bottom: 10px; }
+  .section { margin-bottom: 20px; }
+  .section h3 { color: #8B0000; margin-bottom: 10px; }
+  .btn { padding: 10px 15px; border: 2px solid #DAA520; border-radius: 10px; background: #fff; color: #8B0000; cursor: pointer; margin: 5px; font-weight: 600; }
+  .btn.active { background: #8B0000; color: #fff; }
+  .preview { background: #FFF8E1; border: 3px dashed #DAA520; border-radius: 15px; padding: 20px; text-align: center; margin: 20px 0; }
+  .preview-icon { font-size: 80px; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>✨ Balochi Dress Customizer ✨</h1>
+    <p style="text-align:center; color:#666; margin-bottom:20px;">Design your traditional Balochi dress</p>
+    
+    <div class="section">
+      <h3>1. Pick Dress Style</h3>
+      <button class="btn active">3-Piece</button>
+      <button class="btn">2-Piece</button>
+      <button class="btn">Frock</button>
+    </div>
+    
+    <div class="section">
+      <h3>2. Choose Color</h3>
+      <button class="btn active">Deep Maroon</button>
+      <button class="btn">Royal Blue</button>
+      <button class="btn">Mustard Yellow</button>
+    </div>
+    
+    <div class="section">
+      <h3>3. Embroidery</h3>
+      <button class="btn active">Mirror Work</button>
+      <button class="btn">Soozan Dozi</button>
+      <button class="btn">Resham Work</button>
+    </div>
+    
+    <div class="preview">
+      <div class="preview-icon">👗</div>
+      <h3>Your Design Preview</h3>
+      <p>3-Piece | Deep Maroon | Mirror Work</p>
+    </div>
+  </div>
+</body>
+</html>
